@@ -1,0 +1,37 @@
+@media (max-width: 800px)  {
+
+  #navbar {
+    width: 800px;
+  }
+}
+nav {
+  text-align: left;
+}
+header{
+  font-size: min(5vm, 1.2em);
+}
+#navbar {
+  border: solid 2px;
+  position: fixed;
+  padding: 2%;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: 20%;
+  background-color: white;
+  height: auto;
+}
+code {
+  background-color: rgb(197, 192, 192);
+}
+#main-doc {
+  padding: 5% 28%;
+  width: 40%;
+  height: auto;
+}
+.nav-link{
+  text-decoration: none;
+  color: #000000;
+  margin: 10px ;
+  text-align: left;
+}
